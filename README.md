@@ -1,6 +1,6 @@
 # Game of Life – ein Gitter, eine Regel – Streamlit-Demo
 
-Eine Demo im Portfolio von Sebastian Hanisch (Operations Research und Machine Learning). Repo: `github.com/sebastianhanisch-net/lebensspiel-demo`, App-Adresse (noch nicht deployt): `sebastianhanisch-lebensspiel-demo`.
+Eine Demo im Portfolio von Sebastian Hanisch (Operations Research und Machine Learning). Repo: `github.com/sebastianhanisch-net/lebensspiel-demo`, App: [sebastianhanisch-lebensspiel-demo.streamlit.app](https://sebastianhanisch-lebensspiel-demo.streamlit.app/).
 
 **Game of Life** (Conways „Spiel des Lebens“) ist ein Zellularautomat: Auf einem Gitter ist jede Zelle lebendig oder tot, und **eine einzige Regel** legt aus den acht Nachbarn fest, wer in der nächsten Generation lebt. Die Demo fragt, was auf **endlichen Gittern** aus **Zufallsstarts** wird, wie lange es dauert und wie stark die Antwort an **Größe und Rand** des Gitters hängt. Alles sind Messungen an diesem Modell mit Zufallsdaten, keine Beratung und keine Aussage über reale Lebewesen. Idee, Modell, Code und Erklärtexte sind KI-gestützt entstanden; die Prüfung ist automatisiert (Orakel-, Eigenschafts- und Claims-Tests), dazu Stichproben.
 
