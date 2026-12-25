@@ -339,7 +339,7 @@ st.markdown(
 | **Ein großes Gitter** | Kleine Gitter sind keine Modelle großer: das Aussterben hängt von N ab (Experiment 5), und ein Muster verhält sich auf einem zu kleinen Gitter nicht wie in der Ebene (Experiment 4, Seiten 3 bis 10). | Experimente 4 und 5. |
 | **Ein Zufallsstart mit unabhängigen Zellen (Bernoulli p)** | Andere Anfangsverteilungen (Klumpen, Streifen) sind nicht gemessen. | Nicht gemessen. |
 | **Nur quadratische Gitter bis N = 256** | Für N > 256 ist offen, ob die Zeit bis zum Endzyklus weiter langsamer als linear wächst. Die Enddichte ist nur für N ≤ 256 gemessen. | Experimente 1 und 2. |
-| **Die unendliche Ebene** | Life ist berechnungsuniversell (Conway, Rendell; aus der Literatur, Zusammenfassung gelesen). Daraus folgt, dass „stirbt dieses endliche Muster auf der unendlichen Ebene je aus?“ unentscheidbar ist. Auf jedem endlichen Gitter ist die Frage entscheidbar, zum Preis von 2^k Zuständen (5 × 6: {ev.zahl(2 ** 30)}). | Literatur, nicht von uns gemessen. |
+| **Die unendliche Ebene** | Life ist berechnungsuniversell (Kari, Kapitel 1). Conway hat gezeigt, dass unentscheidbar ist, ob ein endliches Muster auf der unendlichen Ebene je ganz ausstirbt (Kari, Kapitel 1). Auf jedem endlichen Gitter ist die Frage entscheidbar, zum Preis von 2^k Zuständen (5 × 6: {ev.zahl(2 ** 30)}). | Literatur, nicht von uns gemessen. |
 | **Ein Zählgerüst für alle Gitter** | Die Gärten-Anteile gelten für beschriftete Zustände auf diesen Gittern; sie sind über alle Gitter nicht monoton in der Zellenzahl (innerhalb der Reihe 3 × n wachsen sie), und der tote Rand ändert sie in beide Richtungen: bei allen gerechneten 3 × n-Gittern liegen sie mit totem Rand niedriger, bei 4 × 4, 4 × 5, 5 × 5 und 4 × 6 höher als mit Torus. | Experiment 3. |
 """
 )
@@ -391,9 +391,10 @@ $$s(a,b) = \frac{\ln\bigl(m_b / m_a\bigr)}{\ln\bigl(b / a\bigr)}$$
 
 mit den Mitteln $m_a$, $m_b$ der Zeit bis zum Endzyklus; $s = 1$ hieße linear in $N$.
 
-**Literatur** (aus der Literatur, Zusammenfassung gelesen, nicht am Original geprüft): Regel, Universalität und Unentscheidbarkeit nach dem Wikipedia-Artikel
-„Conway's Game of Life“ und LifeWiki „Turing completeness“; Aschedichte etwa 0,03 und die Einordnung von Life „am Rand des Aussterbens“ nach Reia und Kinouchi
-(arXiv 1407.1006, Phys. Rev. E 89, 052123, 2014); Relaxation der Dichte nach Cornu und Hilhorst (arXiv 1809.03266, 2018).
+**Literatur.** Regel, Berechnungsuniversalität und die Unentscheidbarkeit des Aussterbens (nach Kari von Conway gezeigt): J. Kari,
+[„Cellular Automata“](https://users.utu.fi/jkari/wp-content/uploads/sites/1251/2026/02/fullnotes.pdf), Vorlesungsskript, University of Turku, Spring 2026, Kapitel 1.
+Stationäre Dichte etwa 0,03 im Quadratgitter und die Einordnung von Life „am Rand des Aussterbens“: S. M. Reia, O. Kinouchi,
+[arXiv 1407.1006](https://arxiv.org/abs/1407.1006) (Phys. Rev. E 89, 052123, 2014).
         """
     )
 

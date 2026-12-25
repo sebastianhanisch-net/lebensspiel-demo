@@ -6,7 +6,7 @@ Eine Demo im Portfolio von Sebastian Hanisch (Operations Research und Machine Le
 
 ## Warum dieses Problem
 
-Die Regel ist in einem Satz gesagt, das Verhalten nicht: Auf der unendlichen Ebene ist Life berechnungsuniversell, und „stirbt dieses endliche Muster je aus?“ ist dort unentscheidbar (aus der Literatur, Zusammenfassung gelesen). Auf einem **endlichen** Gitter ist alles entscheidbar, weil es nur 2^k Zustände gibt. Die Demo nutzt das: kleine Gitter werden **vollständig** ausgezählt (die ganze Wahrheit), große mit Zufallsstarts gemessen, und zwischen beiden steht die Frage, wann ein Gitter zu klein ist, um die Ebene zu zeigen. Die Kernfrage lautet: **Was bleibt übrig, wenn man die Welt sich selbst überlässt, und wie viel davon hängt am Gitter?**
+Die Regel ist in einem Satz gesagt, das Verhalten nicht: Auf der unendlichen Ebene ist Life berechnungsuniversell, und „stirbt dieses endliche Muster je aus?“ ist dort unentscheidbar (Kari, Kapitel 1, siehe Quellen). Auf einem **endlichen** Gitter ist alles entscheidbar, weil es nur 2^k Zustände gibt. Die Demo nutzt das: kleine Gitter werden **vollständig** ausgezählt (die ganze Wahrheit), große mit Zufallsstarts gemessen, und zwischen beiden steht die Frage, wann ein Gitter zu klein ist, um die Ebene zu zeigen. Die Kernfrage lautet: **Was bleibt übrig, wenn man die Welt sich selbst überlässt, und wie viel davon hängt am Gitter?**
 
 ## Modell
 
@@ -78,7 +78,7 @@ Gegenüber den Erwartungen des Plans (Vormessungen mit anderen Zufalls-Seeds) ha
 * **Kern gegen die Definition (Orakel):** `tests/test_oracle_lebensspiel.py`: die Regel Zelle für Zelle gegen die Regeltafel und gegen eine Mengen-Referenz ohne numpy (Torus und toter Rand); der bitparallele Nachfolger gegen die Mengenregel; Gärten gegen das Bild der Aufzählung und die Schubfach-Summe; Zyklen, Einschwingzeit und Becken gegen Brents Verfahren und das Verfolgen jedes Pfads; die Bahn der Zufallsstarts gegen Brent; **Vorgängersuche mit CP-SAT** (OR-Tools, nur im Test) auf 210 Zuständen von 3 × 3 bis 4 × 4 gegen die Bildmenge; der Torus gegen die Ebene (Ebene als Menge gegen Ebene als 41 × 41-Torus).
 * **Mini-Instanzen von Hand** (`tests/test_algorithm.py`, `test_graph.py`, `test_klein.py`): Blinker, Block, Gleiter, 3 × 3 geschlossen, 4 × 4-Zyklen, bekannte Gärten und Fixpunkte.
 * **Eigenschaften:** Translations-, Dreh- und Spiegelinvarianz, leer bleibt leer, Lichtkegel, Bild + Gärten = 2^k, Summe der Becken = 2^k, 3 × n gegen n × 3.
-* **Literatur:** Block, Bienenstock als Stillleben, Blinker, Toad, Beacon mit Periode 2, Gleiter mit Periode 4 und Verschiebung um (1, 1).
+* **Bekannte Muster** (gegen die Regel nachgerechnet): Block und Bienenstock als Stillleben, Blinker, Toad, Beacon mit Periode 2, Gleiter mit Periode 4 und Verschiebung um (1, 1).
 * **Randfälle:** p = 0 und 1, 3 × 3, ein einziger Start, `gmax` zu klein (zensiert), Zähler (deterministisch), Blockgröße ohne Einfluss, Hash gegen exakten Schlüssel.
 * **Verdikte** an von Hand gesetzten Werten (jede Schwelle inklusive, jede genannte Zahl), **Presets** (vollständig, gültig, Einrasten des Permalinks), **Claims** (jede Zahl der Tabelle oben), **eingefrorene Tabellen** (Aufbau, schnelle Zellen neu gerechnet, Zufallsgenerator gegen die Vorlage und den bekannten Wert).
 * **Oberfläche:** AppTest-Rauchtest (jeder Button, jeder Regler am Minimum und Maximum, jedes Gitter und jedes Muster mit beiden Rändern, jedes Preset), Layout, Footer, Laufzeit-Importe.
@@ -93,11 +93,10 @@ Gegenüber den Erwartungen des Plans (Vormessungen mit anderen Zufalls-Seeds) ha
 
 ## Quellen
 
-Alle Quellen nur in der **Lesestufe K** (Kurzfassung bzw. Zusammenfassung der Seite, nicht am Original geprüft); Zahlen daraus sind als „aus der Literatur“ markiert und nicht von uns gemessen.
+Zahlen aus der Literatur sind nicht von uns gemessen.
 
-* Regel, Berechnungsuniversalität (Conway, Rendell), Unentscheidbarkeit: Wikipedia, „Conway's Game of Life“; LifeWiki, „Turing completeness“ (Spiegelung conwaylife.njohnston.ca).
-* Aschedichte etwa 0,03 und „Rand des Aussterbens“: Reia, Kinouchi, arXiv 1407.1006 (Phys. Rev. E 89, 052123, 2014).
-* Relaxation der Dichte auf Gittern mit periodischem Rand: Cornu, Hilhorst, arXiv 1809.03266 (2018).
+* Regel, Berechnungsuniversalität, Unentscheidbarkeit von „stirbt dieses endliche Muster aus?“ (nach Kari von Conway gezeigt): J. Kari, [„Cellular Automata“](https://users.utu.fi/jkari/wp-content/uploads/sites/1251/2026/02/fullnotes.pdf), Vorlesungsskript, University of Turku, Spring 2026, Kapitel 1.
+* Stationäre Dichte etwa 0,03 im Quadratgitter und „Rand des Aussterbens“: S. M. Reia, O. Kinouchi, [arXiv 1407.1006](https://arxiv.org/abs/1407.1006) (Phys. Rev. E 89, 052123, 2014).
 
 ## Dateistruktur
 

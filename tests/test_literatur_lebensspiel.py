@@ -1,4 +1,4 @@
-"""Bekannte Eigenschaften aus der Literatur (Gardner 1970, Berlekamp/Conway/Guy; Zusammenfassung gelesen, nicht am Original geprüft), gegen die Regel gerechnet:
+"""Bekannte Muster (Block, Blinker und Gleiter nennt J. Kari, „Cellular Automata“, Abschnitt 1.2), gegen die Regel gerechnet:
 Block und Bienenstock sind Stillleben, Blinker, Toad und Beacon haben Periode 2, der Gleiter hat Periode 4 und wandert dabei um (1, 1)."""
 
 import pytest
