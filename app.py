@@ -84,6 +84,17 @@ Weiter unten: fünf Experimente (**🔬**), **🚧 Wo die Annahmen enden** und d
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/lebensspiel-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Beim **Spiel des Lebens** ist jedes Kästchen eines Gitters lebendig oder tot. Eine einzige Regel schaltet alle Kästchen gleichzeitig weiter: Ein lebendes bleibt, wenn zwei oder drei seiner Nachbarn leben, ein totes wird bei genau drei lebendig. Daraus können Figuren entstehen, die wiederkehren oder wandern. Die Demo füllt Gitter zufällig und zeigt, was übrig bleibt, wie lange es dauert und wie sehr die Antwort an Größe und Rand des Gitters hängt. Kleine Gitter zählt sie vollständig aus, große misst sie. Es ist ein Denkmodell mit Zufallsdaten, keine Aussage über echte Lebewesen.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/lebensspiel-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert Game of Life", expanded=True):
     st.markdown(
         """
@@ -348,6 +359,24 @@ st.caption("Nicht untersucht: Methusalems (Muster mit sehr langer Lebensdauer), 
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/lebensspiel-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind ein Gitter aus $H \times W$ Zellen, ein Rand (Torus oder tot) und eine Anfangsdichte $p$. Gesucht ist, wohin die Regel das Gitter führt: nach wie vielen Generationen $\mu$ es in einen Zyklus der Länge $\lambda$ läuft und wie dicht dieser Zyklus im Mittel besetzt ist.
+
+| Symbol | Bedeutung |
+|---|---|
+| $x_t(i,j)$ | Zustand der Zelle $(i,j)$ in Generation $t$ (1 = lebendig) |
+| $n_t(i,j)$ | Zahl der lebenden Nachbarn der Zelle unter den acht umliegenden Zellen |
+| $k = HW$ | Zahl der Zellen; es gibt $2^k$ Zustände |
+| $F$ | Abbildung, die jedem Zustand seinen Nachfolger zuordnet |
+| $\mu$, $\lambda$ | erste Generation im Endzyklus und Länge des Zyklus |
+| $d$ | Enddichte: Anteil lebender Zellen, gemittelt über den Endzyklus |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/lebensspiel-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Lesehilfe.** Gegeben sind ein Gitter aus $H \times W$ Zellen und eine Anfangsdichte $p$; gesucht ist, wohin die Regel das Gitter führt. Die Symbole:
