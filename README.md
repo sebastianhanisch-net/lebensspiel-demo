@@ -73,7 +73,7 @@ Gegenüber den Erwartungen des Plans (Vormessungen mit anderen Zufalls-Seeds) ha
 
 ## Verifikation
 
-`pytest tests -q`: 274 Tests.
+`pytest tests -q`: 275 Tests.
 
 * **Kern gegen die Definition (Orakel):** `tests/test_oracle_lebensspiel.py`: die Regel Zelle für Zelle gegen die Regeltafel und gegen eine Mengen-Referenz ohne numpy (Torus und toter Rand); der bitparallele Nachfolger gegen die Mengenregel; Gärten gegen das Bild der Aufzählung und die Schubfach-Summe; Zyklen, Einschwingzeit und Becken gegen Brents Verfahren und das Verfolgen jedes Pfads; die Bahn der Zufallsstarts gegen Brent; **Vorgängersuche mit CP-SAT** (OR-Tools, nur im Test) auf 210 Zuständen von 3 × 3 bis 4 × 4 gegen die Bildmenge; der Torus gegen die Ebene (Ebene als Menge gegen Ebene als 41 × 41-Torus).
 * **Mini-Instanzen von Hand** (`tests/test_algorithm.py`, `test_graph.py`, `test_klein.py`): Blinker, Block, Gleiter, 3 × 3 geschlossen, 4 × 4-Zyklen, bekannte Gärten und Fixpunkte.

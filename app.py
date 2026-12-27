@@ -379,17 +379,6 @@ with st.expander("📐 Mathematische Formulierung"):
     # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
-**Lesehilfe.** Gegeben sind ein Gitter aus $H \times W$ Zellen und eine Anfangsdichte $p$; gesucht ist, wohin die Regel das Gitter führt. Die Symbole:
-
-| Symbol | Bedeutung |
-|---|---|
-| $x_t(i,j) \in \{0,1\}$ | Zustand der Zelle $(i,j)$ in Generation $t$ (1 = lebendig) |
-| $n_t(i,j)$ | Zahl der lebenden Nachbarn von $(i,j)$ unter den 8 umliegenden Zellen |
-| $k = HW$ | Zahl der Zellen; es gibt $2^k$ Zustände |
-| $F$ | Abbildung, die jeden Zustand auf seinen Nachfolger abbildet |
-| $\mu$, $\lambda$ | Generation, ab der der Endzyklus beginnt, und seine Länge (Periode) |
-| $d$ | Enddichte |
-
 **Regel.** Auf dem Torus rechnen die Indizes modulo $H$ und $W$ (mit $H, W \ge 3$), beim toten Rand zählen Zellen außerhalb als 0:
 
 $$n_t(i,j) = \sum_{(a,b) \in \{-1,0,1\}^2 \setminus \{(0,0)\}} x_t(i+a,\, j+b)$$
